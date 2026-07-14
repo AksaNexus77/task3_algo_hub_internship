@@ -1,0 +1,30 @@
+{
+  "best_model": "SVM",
+  "features": [
+    "tenure_months",
+    "monthly_charges",
+    "total_charges",
+    "num_support_calls",
+    "paperless_billing",
+    "has_partner",
+    "has_dependents",
+    "senior_citizen",
+    "num_add_on_services",
+    "satisfaction_score",
+    "avg_monthly_usage_gb",
+    "late_payments_last_year",
+    "charges_per_tenure",
+    "support_call_rate",
+    "contract_type",
+    "internet_service",
+    "payment_method"
+  ],
+  "churn_rate_train": 0.24,
+  "metrics": {
+    "accuracy": 0.77125,
+    "precision": 0.5141955835962145,
+    "recall": 0.8489583333333334,
+    "f1": 0.6404715127701375,
+    "roc_auc": 0.8742118969298246
+  }
+}

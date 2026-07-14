@@ -1,0 +1,25 @@
+feature,mean_abs_shap
+cat__contract_type_Month-to-month,0.09117215257096202
+num__satisfaction_score,0.05652084295035239
+num__tenure_months,0.056155637558272985
+num__num_support_calls,0.04339043918787838
+cat__payment_method_Electronic check,0.042266135649005006
+cat__contract_type_Two year,0.041865757087818777
+cat__internet_service_Fiber optic,0.03917635801726102
+num__late_payments_last_year,0.034182401535680515
+cat__internet_service_No,0.02797310382544309
+num__num_add_on_services,0.027881928573985033
+num__has_partner,0.02687134198733806
+num__senior_citizen,0.026251598492595573
+num__charges_per_tenure,0.01836156998722701
+num__paperless_billing,0.018050792082764125
+num__monthly_charges,0.017749746629446096
+num__has_dependents,0.015832606171502873
+cat__payment_method_Credit card,0.013136289773948451
+cat__payment_method_Bank transfer,0.012661666806183086
+cat__contract_type_One year,0.006232490234271519
+num__support_call_rate,0.004543759061376897
+num__total_charges,0.0023574004724872103
+num__avg_monthly_usage_gb,0.0016817354982002135
+cat__payment_method_Mailed check,0.0009084272320655815
+cat__internet_service_DSL,0.0005869552624432352
